@@ -2,6 +2,8 @@
 
 Handmade craft goods: greeting cards, tote bags, cups, stickers, and more.
 
+![Curator site preview](docs/preview.png)
+
 This is a static website (plain HTML, CSS and JavaScript, no build step) styled in sky blue and lavender.
 
 ## Project layout
