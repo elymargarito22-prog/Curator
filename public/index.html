@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curator | Handmade Cards, Tote Bags, Cups &amp; Crafts</title>
+  <meta name="description" content="Curator makes handmade greeting cards, tote bags, cups, stickers and other craft items, made to order for gifts, parties and everyday joy.">
+  <meta name="theme-color" content="#87ceeb">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2387ceeb'/%3E%3Cpath d='M32 14l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z' fill='%23c3b1ec'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#" class="logo">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="#87ceeb"/>
+          <path d="M32 14l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#c3b1ec"/>
+        </svg>
+        Curator
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#occasions">Occasions</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Handmade with love</span>
+          <h1>Crafts that make <span>every day special</span></h1>
+          <p>Curator designs and makes greeting cards, tote bags, cups and many more craft items: personalized, made to order, and wrapped with care.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">See our crafts</a>
+            <a href="#order" class="btn btn-secondary">Request a custom order</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob"></div>
+          <!-- Card -->
+          <svg class="float f1" viewBox="0 0 160 130">
+            <rect x="10" y="10" width="140" height="110" rx="10" fill="#fff"/>
+            <rect x="22" y="22" width="116" height="62" rx="8" fill="#dff1fc"/>
+            <path d="M80 72c-14-10-24-17-24-27a11 11 0 0 1 24-5 11 11 0 0 1 24 5c0 10-10 17-24 27z" fill="#c3b1ec"/>
+            <rect x="40" y="94" width="80" height="8" rx="4" fill="#dcd0f5"/>
+            <rect x="55" y="106" width="50" height="6" rx="3" fill="#b9e2f8"/>
+          </svg>
+          <!-- Cup -->
+          <svg class="float f2" viewBox="0 0 140 150">
+            <path d="M30 30h70l-8 105a10 10 0 0 1-10 9H48a10 10 0 0 1-10-9z" fill="#fff"/>
+            <rect x="24" y="22" width="82" height="14" rx="7" fill="#9479d6"/>
+            <path d="M98 55h10a18 18 0 0 1 0 36h-13" fill="none" stroke="#fff" stroke-width="10"/>
+            <circle cx="67" cy="82" r="18" fill="#87ceeb"/>
+            <circle cx="61" cy="78" r="3" fill="#fff"/>
+            <circle cx="73" cy="78" r="3" fill="#fff"/>
+            <path d="M60 88q7 6 14 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </svg>
+          <!-- Tote -->
+          <svg class="float f3" viewBox="0 0 160 160">
+            <path d="M55 50V35a25 25 0 0 1 50 0v15" fill="none" stroke="#5f46a8" stroke-width="7"/>
+            <path d="M28 50h104l-8 100H36z" fill="#fff"/>
+            <path d="M80 80l7 14 15 2-11 10 3 15-14-7-14 7 3-15-11-10 15-2z" fill="#87ceeb"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+      <div class="container">
+        <div class="section-head">
+          <h2>What we make</h2>
+          <p>A few examples of the crafts Curator creates. Every item can be personalized with names, dates, colors or your own artwork.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="paper" aria-pressed="false">Cards &amp; paper</button>
+          <button class="filter-btn" data-filter="bags" aria-pressed="false">Bags</button>
+          <button class="filter-btn" data-filter="drinkware" aria-pressed="false">Cups &amp; drinkware</button>
+          <button class="filter-btn" data-filter="home" aria-pressed="false">Home</button>
+          <button class="filter-btn" data-filter="accessories" aria-pressed="false">Accessories</button>
+        </div>
+
+        <div class="product-grid">
+          <!-- Greeting cards -->
+          <article class="product" data-category="paper">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Handmade greeting card with a heart">
+                <path d="M100 20L40 35v100l60-15z" fill="#dcd0f5"/>
+                <path d="M100 20l60 15v100l-60-15z" fill="#fff"/>
+                <path d="M130 90c-12-8-20-14-20-22a9 9 0 0 1 20-4 9 9 0 0 1 20 4c0 8-8 14-20 22z" fill="#9479d6"/>
+                <circle cx="118" cy="50" r="3" fill="#87ceeb"/><circle cx="145" cy="56" r="2.5" fill="#87ceeb"/><circle cx="140" cy="108" r="3" fill="#87ceeb"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Greeting Cards</h3>
+              <p>Hand-lettered cards for birthdays, weddings, thank-yous and just-because moments.</p>
+              <div class="product-meta"><span class="price">From $6</span><span class="tag">Bestseller</span></div>
+            </div>
+          </article>
+
+          <!-- Tote bags -->
+          <article class="product" data-category="bags">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Canvas tote bag with a flower print">
+                <path d="M78 45V32a22 22 0 0 1 44 0v13" fill="none" stroke="#5f46a8" stroke-width="6"/>
+                <path d="M55 45h90l-7 95H62z" fill="#fff"/>
+                <g transform="translate(100 92)">
+                  <circle r="9" fill="#87ceeb"/>
+                  <circle cy="-17" r="10" fill="#c3b1ec"/><circle cy="17" r="10" fill="#c3b1ec"/>
+                  <circle cx="-17" r="10" fill="#c3b1ec"/><circle cx="17" r="10" fill="#c3b1ec"/>
+                  <circle r="7" fill="#87ceeb"/>
+                </g>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Tote Bags</h3>
+              <p>Sturdy canvas totes, hand-painted or printed with your name, logo or favorite quote.</p>
+              <div class="product-meta"><span class="price">From $18</span><span class="tag">Custom</span></div>
+            </div>
+          </article>
+
+          <!-- Cups -->
+          <article class="product" data-category="drinkware">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Ceramic mug with clouds">
+                <path d="M55 30h80v85a15 15 0 0 1-15 15H70a15 15 0 0 1-15-15z" fill="#fff"/>
+                <path d="M135 50h10a20 20 0 0 1 0 40h-10" fill="none" stroke="#fff" stroke-width="10"/>
+                <ellipse cx="95" cy="30" rx="40" ry="6" fill="#dcd0f5"/>
+                <path d="M72 80a10 10 0 0 1 12-10 13 13 0 0 1 24 2 9 9 0 0 1 4 17H76a8 8 0 0 1-4-9z" fill="#87ceeb"/>
+                <path d="M85 20q-5-8 0-14M100 22q-5-8 0-14" stroke="#9479d6" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Cups &amp; Mugs</h3>
+              <p>Ceramic mugs and cups with hand-drawn designs. Dishwasher-safe and made for daily coffee.</p>
+              <div class="product-meta"><span class="price">From $16</span><span class="tag">Popular</span></div>
+            </div>
+          </article>
+
+          <!-- Tumblers -->
+          <article class="product" data-category="drinkware">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Tumbler with straw and name">
+                <path d="M110 8l-8 30" stroke="#9479d6" stroke-width="6" stroke-linecap="round"/>
+                <rect x="70" y="30" width="60" height="12" rx="5" fill="#9479d6"/>
+                <path d="M72 42h56l-8 95H80z" fill="#fff"/>
+                <rect x="80" y="78" width="40" height="18" rx="9" fill="#b9e2f8"/>
+                <text x="100" y="91" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="11" fill="#1d6f99">Mia</text>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Name Tumblers</h3>
+              <p>Insulated tumblers with straw and personalized vinyl names. Great for bridal parties and teams.</p>
+              <div class="product-meta"><span class="price">From $22</span><span class="tag">Personalized</span></div>
+            </div>
+          </article>
+
+          <!-- Stickers -->
+          <article class="product" data-category="paper">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Sheet of cute stickers">
+                <rect x="45" y="15" width="110" height="125" rx="10" fill="#fff"/>
+                <circle cx="78" cy="48" r="18" fill="#87ceeb"/>
+                <circle cx="72" cy="45" r="2.5" fill="#fff"/><circle cx="84" cy="45" r="2.5" fill="#fff"/>
+                <path d="M72 53q6 5 12 0" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <path d="M122 30l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z" fill="#c3b1ec"/>
+                <path d="M78 118c-12-8-20-14-20-22a9 9 0 0 1 20-4 9 9 0 0 1 20 4c0 8-8 14-20 22z" fill="#c3b1ec"/>
+                <path d="M110 105a14 14 0 0 1 28 0 10 10 0 0 1 0 20h-28a10 10 0 0 1 0-20z" fill="#b9e2f8"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Sticker Sheets</h3>
+              <p>Glossy, waterproof stickers for laptops, journals and water bottles, from our designs or yours.</p>
+              <div class="product-meta"><span class="price">From $5</span><span class="tag">Fun</span></div>
+            </div>
+          </article>
+
+          <!-- T-shirts -->
+          <article class="product" data-category="accessories">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="T-shirt with rainbow print">
+                <path d="M75 18l-35 18 12 25 13-6v80h70V55l13 6 12-25-35-18a25 15 0 0 1-50 0z" fill="#fff"/>
+                <path d="M78 95a22 22 0 0 1 44 0" fill="none" stroke="#9479d6" stroke-width="6"/>
+                <path d="M86 95a14 14 0 0 1 28 0" fill="none" stroke="#87ceeb" stroke-width="6"/>
+                <path d="M94 95a6 6 0 0 1 12 0" fill="none" stroke="#c3b1ec" stroke-width="6"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Custom T-Shirts</h3>
+              <p>Soft cotton tees with heat-pressed or hand-painted designs for families, events and clubs.</p>
+              <div class="product-meta"><span class="price">From $20</span><span class="tag">Custom</span></div>
+            </div>
+          </article>
+
+          <!-- Keychains -->
+          <article class="product" data-category="accessories">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Acrylic keychain shaped like a star">
+                <circle cx="100" cy="30" r="14" fill="none" stroke="#5f46a8" stroke-width="5"/>
+                <rect x="96" y="42" width="8" height="18" rx="3" fill="#9479d6"/>
+                <path d="M100 58l13 26 29 4-21 20 5 29-26-14-26 14 5-29-21-20 29-4z" fill="#87ceeb" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Keychains</h3>
+              <p>Acrylic and resin keychains with initials, pressed flowers or glitter. Small gifts that last.</p>
+              <div class="product-meta"><span class="price">From $8</span><span class="tag">Gift idea</span></div>
+            </div>
+          </article>
+
+          <!-- Bookmarks -->
+          <article class="product" data-category="paper">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Bookmarks with tassels">
+                <rect x="65" y="20" width="32" height="110" rx="5" fill="#fff" transform="rotate(-8 81 75)"/>
+                <rect x="105" y="20" width="32" height="110" rx="5" fill="#fff" transform="rotate(8 121 75)"/>
+                <circle cx="76" cy="45" r="8" fill="#87ceeb"/>
+                <circle cx="126" cy="45" r="8" fill="#c3b1ec"/>
+                <path d="M74 70q8 10 0 20q-8 10 0 20" stroke="#c3b1ec" stroke-width="4" fill="none"/>
+                <path d="M128 70q-8 10 0 20q8 10 0 20" stroke="#87ceeb" stroke-width="4" fill="none"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Bookmarks</h3>
+              <p>Laminated bookmarks with tassels, watercolor art and your favorite book quotes.</p>
+              <div class="product-meta"><span class="price">From $4</span><span class="tag">Reader fave</span></div>
+            </div>
+          </article>
+
+          <!-- Pillows -->
+          <article class="product" data-category="home">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Throw pillow with moon design">
+                <path d="M45 30q55-15 110 0q12 45 0 90q-55 15-110 0q-12-45 0-90z" fill="#fff"/>
+                <path d="M110 55a25 25 0 1 0 15 35 20 20 0 1 1-15-35z" fill="#9479d6"/>
+                <circle cx="72" cy="55" r="3" fill="#87ceeb"/><circle cx="130" cy="50" r="2.5" fill="#87ceeb"/><circle cx="75" cy="100" r="2.5" fill="#87ceeb"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Throw Pillows</h3>
+              <p>Printed pillow covers with names, pet portraits or cozy sayings for any room.</p>
+              <div class="product-meta"><span class="price">From $25</span><span class="tag">Home</span></div>
+            </div>
+          </article>
+
+          <!-- Journals -->
+          <article class="product" data-category="paper">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Personalized notebook journal">
+                <rect x="58" y="15" width="88" height="120" rx="8" fill="#fff"/>
+                <rect x="58" y="15" width="14" height="120" rx="4" fill="#c3b1ec"/>
+                <rect x="85" y="45" width="48" height="30" rx="6" fill="#dff1fc"/>
+                <rect x="92" y="56" width="34" height="6" rx="3" fill="#87ceeb"/>
+                <path d="M130 15v28l7-6 7 6V15" fill="#9479d6"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Journals &amp; Notebooks</h3>
+              <p>Hand-bound journals with custom covers, perfect for planners, recipes and sketching.</p>
+              <div class="product-meta"><span class="price">From $14</span><span class="tag">Handbound</span></div>
+            </div>
+          </article>
+
+          <!-- Candles -->
+          <article class="product" data-category="home">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Candle in a jar with a label">
+                <path d="M100 20q-12 16 0 28q12-12 0-28z" fill="#9479d6"/>
+                <rect x="98" y="46" width="4" height="12" fill="#5b5a78"/>
+                <rect x="65" y="55" width="70" height="80" rx="12" fill="#fff"/>
+                <rect x="75" y="80" width="50" height="32" rx="6" fill="#dcd0f5"/>
+                <rect x="83" y="90" width="34" height="5" rx="2.5" fill="#9479d6"/>
+                <rect x="88" y="99" width="24" height="4" rx="2" fill="#87ceeb"/>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Scented Candles</h3>
+              <p>Soy candles in reusable jars with custom labels. Lavender and sea breeze are favorites.</p>
+              <div class="product-meta"><span class="price">From $15</span><span class="tag">New</span></div>
+            </div>
+          </article>
+
+          <!-- Pouches -->
+          <article class="product" data-category="bags">
+            <div class="product-art">
+              <svg viewBox="0 0 200 150" role="img" aria-label="Zipper pouch with initial">
+                <rect x="40" y="35" width="120" height="85" rx="14" fill="#fff"/>
+                <rect x="40" y="35" width="120" height="14" rx="7" fill="#9479d6"/>
+                <circle cx="150" cy="42" r="5" fill="#87ceeb"/>
+                <path d="M150 47v14" stroke="#87ceeb" stroke-width="3"/>
+                <text x="100" y="100" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="36" font-weight="600" fill="#87ceeb">A</text>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3>Zipper Pouches</h3>
+              <p>Pencil and makeup pouches with initials or patterns, sized for school, travel and everyday bags.</p>
+              <div class="product-meta"><span class="price">From $12</span><span class="tag">Personalized</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>From idea to doorstep in four simple steps.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <h3>Pick an item</h3>
+            <p>Choose a card, tote, cup or any craft from our collection.</p>
+          </li>
+          <li class="step">
+            <h3>Make it yours</h3>
+            <p>Tell us the names, colors, dates or artwork you'd like.</p>
+          </li>
+          <li class="step">
+            <h3>Approve the design</h3>
+            <p>We send you a preview to review before anything is made.</p>
+          </li>
+          <li class="step">
+            <h3>We craft &amp; ship</h3>
+            <p>Your item is handmade, carefully wrapped and sent to you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Occasions -->
+    <section id="occasions">
+      <div class="container">
+        <div class="section-head">
+          <h2>Perfect for every occasion</h2>
+          <p>Party favors, gift sets and bulk orders are welcome.</p>
+        </div>
+        <ul class="occasions">
+          <li>🎂 Birthdays</li>
+          <li>💍 Weddings &amp; bridal parties</li>
+          <li>🍼 Baby showers</li>
+          <li>🎓 Graduations</li>
+          <li>🍎 Teacher gifts</li>
+          <li>🎄 Holidays</li>
+          <li>💼 Small business merch</li>
+          <li>💜 Just because</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Order form -->
+    <section id="order" class="order">
+      <div class="container">
+        <div class="order-card">
+          <div class="section-head">
+            <h2>Request a custom order</h2>
+            <p>Tell us what you have in mind and we'll get back to you with ideas and a quote.</p>
+          </div>
+          <form name="order" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="order">
+            <p class="hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="item">Item</label>
+                <select id="item" name="item" required>
+                  <option value="">Choose an item…</option>
+                  <option>Greeting cards</option>
+                  <option>Tote bags</option>
+                  <option>Cups &amp; mugs</option>
+                  <option>Name tumblers</option>
+                  <option>Sticker sheets</option>
+                  <option>Custom t-shirts</option>
+                  <option>Keychains</option>
+                  <option>Bookmarks</option>
+                  <option>Throw pillows</option>
+                  <option>Journals &amp; notebooks</option>
+                  <option>Scented candles</option>
+                  <option>Zipper pouches</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="quantity">Quantity</label>
+                <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+              </div>
+              <div class="field full">
+                <label for="details">Design details</label>
+                <textarea id="details" name="details" placeholder="Names, colors, occasion, date needed…"></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send request</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Curator</strong>: handmade cards, totes, cups &amp; crafts</p>
+      <p>&copy; <span id="year">2026</span> Curator. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
